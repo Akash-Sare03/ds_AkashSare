@@ -43,5 +43,8 @@ The notebook automatically loads CSVs from GitHub, so you don’t need to upload
 ---
 
 ### 📈 Conclusion
-Traders are often more profitable during *Fear* phases and less successful during *Greed*.  
-Smart trading requires emotional control and data-driven decisions — not hype or herd behavior.
+From this analysis, we can see that traders usually make more profit when the market is in a Fear phase. This means that those who take calm, confident decisions during fearful times often get better results. 
+
+On the other hand, during Greed periods, trading activity and volume increase, but profits go down. This shows that when traders get overconfident and trade too much, they end up losing more. 
+
+In short, smart traders do better when they go against the crowd - staying disciplined and careful instead of following emotions or hype.
