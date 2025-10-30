@@ -33,7 +33,7 @@ trading strategies.
 
 ---
 
-### 🚀 How to Run This Notebook
+### How to Run This Notebook
 You can open and run this notebook directly in Google Colab — no setup needed!
 
 [▶️ Open in Google Colab](https://colab.research.google.com/github/Akash-Sare03/ds_AkashSare/blob/main/notebook_1.ipynb)
@@ -42,7 +42,7 @@ The notebook automatically loads CSVs from GitHub, so you don’t need to upload
 
 ---
 
-### 📈 Conclusion
+### Conclusion
 From this analysis, we can see that traders usually make more profit when the market is in a Fear phase. This means that those who take calm, confident decisions during fearful times often get better results. 
 
 On the other hand, during Greed periods, trading activity and volume increase, but profits go down. This shows that when traders get overconfident and trade too much, they end up losing more. 
